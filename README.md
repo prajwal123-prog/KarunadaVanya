@@ -6,14 +6,10 @@ Karunada-Vanya is an Android-based mobile application designed to promote wildli
 
 This project aims to create awareness about Karnataka’s wildlife and encourage peaceful coexistence between humans and animals.
 
----
-
 ## Problem Statement
 People living near forest-border areas often face wildlife-related incidents such as elephant movement, leopard sightings, and crop damage. Many communities see wildlife as a threat due to lack of awareness and safety knowledge.
 
 Karunada-Vanya addresses this problem by combining wildlife education, community alert reporting, and safety guidance into a single mobile application.
-
----
 
 ## Features
 
@@ -33,8 +29,6 @@ Features:
 - Kannada descriptions
 - Scrollable wildlife cards
 
----
-
 ### 2. Live Wildlife Alerts
 Users can:
 - Report wildlife sightings
@@ -48,8 +42,6 @@ Supported alerts:
 - Leopard sightings
 - Other wildlife movement
 
----
-
 ### 3. Safety Guide
 Includes:
 - Elephant near field safety instructions
@@ -62,16 +54,12 @@ Contains:
 - English guidance
 - Kannada guidance
 
----
-
 ### 4. Forest Sounds
 Animal and bird sound playback:
 - Elephant
 - Tiger
 - Leopard
 - Morning birds
-
----
 
 ### 5. User Authentication
 Authentication system includes:
@@ -80,8 +68,6 @@ Authentication system includes:
 - Forgot Password
 - Verify Code Screen
 - Reset Password
-
----
 
 ## Technology Stack
 
@@ -104,8 +90,6 @@ Authentication system includes:
 - Drawable resources
 - Audio resources
 - PNG wildlife images
-
----
 
 ## Project Structure
 
