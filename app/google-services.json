@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545035674259",
+    "project_id": "karunadavanya-dd358",
+    "storage_bucket": "karunadavanya-dd358.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545035674259:android:0b9051d7f919b54807a366",
+        "android_client_info": {
+          "package_name": "com.example.karunadavanya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoOREyG-UHi4fHVD3TI-AKGgMovUcLmAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
