@@ -1,6 +1,32 @@
 # Karunada-Vanya
 ### Wildlife Education & Safety Android Application
 
+
+## 🚀 Live Application Demo
+
+Experience the Karunada Vanya Android application directly in your browser.
+
+[▶ Launch Karunada Vanya – Live Demo](https://appetize.io/app/b_secans4wxfmmw52v3rc22u6apu)
+
+## 📱 Project Overview
+
+Karunada Vanya is a Wildlife Education and Alert application developed using Kotlin and Android Studio.
+
+### Technologies Used
+- Kotlin
+- Android Studio
+- Firebase Authentication
+- Firebase Realtime Database
+- Gemini API
+
+### Key Features
+- Wildlife Information and Education
+- Wildlife Movement Alerts
+- Community Reporting
+- Forest Sounds
+- Kannada and English Support
+
+
 ## Overview
 Karunada-Vanya is an Android-based mobile application designed to promote wildlife awareness, conservation education, and community safety in forest-border regions. The application helps users learn about wildlife while providing real-time alerts and safety guidance for human-wildlife conflict situations.
 
